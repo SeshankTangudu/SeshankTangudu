@@ -100,7 +100,6 @@ Artificial Intelligence · AI Agents · Software Engineering · Full Stack Devel
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SeshankTangudu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
   <img width="49%" src="https://streak-stats.demolab.com?user=SeshankTangudu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
