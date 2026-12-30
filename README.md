@@ -6,7 +6,7 @@
 <!-- ===================== HERO BANNER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:2E1065,60:7C3AED,100:A855F7&height=240&section=header&text=SESHANK%20TANGUDU&fontSize=54&fontColor=E2E8F0&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer%20%E2%80%A2%20B.Tech%20CSE%20%40%20GMRIT%20%E2%80%A2%20Quantum%20Computing%20Enthusiast&descAlignY=62&descSize=16&descColor=C4B5FD" width="100%" alt="Seshank Tangudu Banner"/>
+<img src="./assets/banner.svg" width="100%" alt="Seshank Tangudu Banner"/>
 
 <br/>
 
@@ -427,10 +427,9 @@ A curated repository of notes, code notebooks, and architecture patterns built w
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SeshankTangudu&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=A855F7&icon_color=7C3AED&text_color=C4B5FD" alt="Seshank's GitHub Stats" />
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SeshankTangudu&theme=radical" alt="Seshank's GitHub Stats" />
 &nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SeshankTangudu&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=A855F7&text_color=C4B5FD" alt="Most Used Languages" />
-
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SeshankTangudu&theme=radical" alt="Most Used Languages" />
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=SeshankTangudu&theme=dark&hide_border=true&background=0d1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C4B5FD&dates=8b949e" alt="GitHub Streak" />
