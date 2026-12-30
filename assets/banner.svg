@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="35%" stop-color="#2E1065" />
+      <stop offset="70%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#bg)" d="M0,0 L1200,0 L1200,175 Q900,245 600,185 T0,195 Z" />
+
+  <text x="50%" y="95" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="3">
+    SESHANK TANGUDU
+  </text>
+
+  <text x="50%" y="142" text-anchor="middle" fill="#C4B5FD" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="1">
+    AI &amp; Full-Stack Developer • B.Tech CSE @ GMRIT • Quantum Computing Enthusiast
+  </text>
+</svg>
